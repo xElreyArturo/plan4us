@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "build_number": 3,
-  "published_at": "2026-11-27T17:37:26.005387+00:00",
+  "version": "1.1.0",
+  "build_number": 4,
+  "published_at": "2026-12-02T10:57:55.231884+00:00",
   "android": {
     "available": true,
     "url": "https://github.com/xElreyArturo/plan4us/releases/latest/download/plan4us.apk",
-    "size_bytes": 61378083,
-    "sha256": "76a9a1042d9297e0463bdebf5e7e773b1d11a159a554ecbe9af2bc1c0f6550bb"
+    "size_bytes": 62209121,
+    "sha256": "377f4de863a35a01154d49e6e1818d1256c6c98d6bdd000f3043a8e2850253f7"
   }
 }

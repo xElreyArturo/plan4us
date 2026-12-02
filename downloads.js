@@ -22,7 +22,7 @@ async function loadRelease() {
     const megabytes = (release.android.size_bytes / 1024 / 1024).toFixed(0);
     version.textContent = `Versión ${release.version} · Android · ${megabytes} MB`;
   } catch {
-    version.textContent = "No se ha podido consultar la descarga. Recarga esta página para volver a intentarlo.";
+    version.textContent = "La descarga ofrece la última versión publicada. No se ha podido consultar su número de versión.";
   }
 }
 
