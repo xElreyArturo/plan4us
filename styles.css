@@ -76,7 +76,7 @@ p {
 
 nav {
   display: grid;
-  grid-auto-rows: 1fr;
+  grid-template-rows: 1fr 1fr auto;
   gap: .75rem;
   max-width: 24rem;
   margin-top: clamp(2rem, 5vh, 3.5rem);
@@ -118,6 +118,17 @@ a svg {
   color: var(--deep-purple);
 }
 
+.feedback {
+  justify-self: center;
+  gap: .375rem;
+  min-height: 2.75rem;
+  padding: .5rem;
+  color: var(--purple);
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
 a:focus-visible {
   outline: 3px solid var(--purple);
   outline-offset: 4px;
@@ -153,6 +164,10 @@ a:focus-visible {
 
   .android:hover {
     background: #e6deef;
+  }
+
+  .feedback:hover {
+    color: var(--deep-purple);
   }
 }
 
